@@ -11,7 +11,7 @@ Suno의 Custom 모드에 그대로 붙여 넣는 값이다. 칸은 세 개다.
 ## Style of Music
 
 ```
-Korean ballad, K-drama OST, emotional female vocal, soft piano intro, slow build, strings, key change, powerful high belting climax, gospel choir, cinematic, 74 bpm
+Korean ballad, K-drama OST, cinematic. Emotional female vocal, clear and fragile. First half very quiet and sparse: solo piano and soft, almost whispered singing. From the second verse, strings and soft drums enter and the emotion builds step by step. Bridge crescendo into a key change. Final chorus is an explosive climax: full orchestra, big drums, large gospel choir backing vocals, powerful very high belting, raw desperate crying-out vocals, almost screaming. Quiet solo piano outro. 74 bpm.
 ```
 
 ## Lyrics
@@ -96,3 +96,15 @@ Korean ballad, K-drama OST, emotional female vocal, soft piano intro, slow build
 - 대괄호 안은 부르는 말이 아니라 구간과 연주 지시다. 소괄호 안은 코러스가 따라 부르는 말이다.
 - 클라이맥스가 약하면 Style of Music 맨 앞에 `explosive emotional climax, raw desperate belting`을 덧붙여 다시 만든다.
 - 전반부가 처음부터 크면 Style of Music의 `soft piano intro`를 `very quiet sparse piano first half`로 바꾼다.
+
+## 생성 기록
+
+2026-12-03에 위 값으로 Suno에서 두 곡을 만들었다. 모델 v6, 여성 보컬 고정, 스타일 반영 강도 0.7.
+
+| | 길이 | 링크 |
+|---|---|---|
+| 1번 | 4분 30초 | https://suno.com/song/b61904dc-c94f-409d-b760-e2650f45a13e |
+| 2번 | 5분 13초 | https://suno.com/song/4678858f-83ee-48b6-8e24-75c4f6b7fac0 |
+
+Suno의 듣기 분석으로는 두 곡 모두 조용한 도입, 단계적 고조, 고음과 코러스가 있는 클라이맥스, 조용한 끝맺음을 갖췄다. 클라이맥스는 "강하고 극적이지만 절규에 가깝지는 않다"고 나왔다.
+
